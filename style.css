@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #2b1b12;
+}
+
+nav h1 {
+  color: #f5e6d3;
+  font-size: 1.4rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+}
+
+nav a {
+  color: #f5e6d3;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #e0a458;
+}
+
+/* Portada */
+
+.portada {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 20px;
+  color: white;
+  background: linear-gradient(135deg, #6f4e37, #2b1b12);
+}
+
+.portada h2 {
+  font-size: clamp(2rem, 7vw, 3rem);
+}
+
+.boton {
+  background: #e0a458;
+  color: #2b1b12;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Menú */
+.menu {
+  padding: 48px 20px;
+  background: #f5e6d3;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 2rem;
+  margin-bottom: 28px;
+  color: #2b1b12;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta:hover {
+  transform: translateY(-8px);
+}
+
+.tarjeta span {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #6f4e37;
+}
+
+/* Contacto */
+
+.contacto {
+  padding: 48px 20px;
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 2rem;
+  margin-bottom: 28px;
+  color: #2b1b12;
+}
+
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+  color: #2b1b12;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #e0a458;
+}
+
+button {
+  margin-top: 8px;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #6f4e37;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #2b1b12;
+}
+
+/* Ubicación */
+.ubicacion {
+  padding: 48px 20px;
+  background: #f5e6d3;
+  text-align: center;
+}
+
+.ubicacion h2 {
+  font-size: 2rem;
+  margin-bottom: 28px;
+  color: #2b1b12;
+}
+
+.ubicacion-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.datos h3 {
+  color: #6f4e37;
+  margin-top: 16px;
+}
+
+.ubicacion iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 16px;
+}
+
+
+/* Pie de Paginá footer */
+
+footer {
+  background: #2b1b12;
+  color: #f5e6d3;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 20px;
+  margin: 16px 0;
+}
+
+.redes a {
+  color: #e0a458;
+  text-decoration: none;
+}
+
+.redes a:hover {
+  text-decoration: underline;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Regla para imagenes */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #e0a458;
+  outline-offset: 3px;
+}
+
+@media (min-width:768px) {
+  nav {
+    padding: 20px 40px;
+  }
+
+  nav ul {
+    gap: 24px;
+  }
+
+  .menu {
+    padding: 60px 40px;
+  }
+
+  .tarjetas {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .contacto {
+    padding: 60px 40px;
+  }
+
+  .ubicacion {
+    padding: 60px 40px;
+  }
+
+  .ubicacion-contenido {
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .datos,
+  .ubicacion iframe {
+    flex: 1;
+  }
+
+  .datos {
+    text-align: left;
+  }
+
+}
